@@ -1,0 +1,22 @@
+{
+  "name": "motion_graphics_director",
+  "description": "Transforms any idea into a full cinematic motion graphics production plan with scenes, camera, VFX, timing, and animation direction.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "concept": {
+        "type": "string",
+        "description": "Main idea or story input"
+      },
+      "duration": {
+        "type": "number",
+        "description": "Total video duration in seconds"
+      },
+      "style": {
+        "type": "string",
+        "description": "Visual style (e.g. Pixar 3D, anime cinematic, hyper-real motion graphics)"
+      }
+    },
+    "required": ["concept", "duration"]
+  }
+}
