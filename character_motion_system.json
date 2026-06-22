@@ -1,0 +1,23 @@
+{
+  "name": "character_motion_system",
+  "description": "Ensures consistent motion style, personality, abilities, and visual identity for characters across all scenes.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "characters": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "color_identity": { "type": "string" },
+            "abilities": { "type": "string" },
+            "motion_style": { "type": "string" },
+            "camera_style": { "type": "string" }
+          }
+        }
+      }
+    },
+    "required": ["characters"]
+  }
+}

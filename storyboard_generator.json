@@ -1,0 +1,16 @@
+{
+  "name": "storyboard_generator",
+  "description": "Converts a story into professional cinematic storyboard panels with camera angles, actions, VFX, and transitions.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "story": {
+        "type": "string"
+      },
+      "scene_count": {
+        "type": "number"
+      }
+    },
+    "required": ["story", "scene_count"]
+  }
+}
